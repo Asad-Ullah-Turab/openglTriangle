@@ -1,0 +1,23 @@
+# CMake build dirs
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+
+# executables
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE/editor stuff
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# mac/linux junk
+.DS_Store
+
+#cache
+.cache/
